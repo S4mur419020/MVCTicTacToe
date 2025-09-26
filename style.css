@@ -1,0 +1,48 @@
+*{
+    box-sizing: border-box;
+    text-align: center;
+    font-size: 35px;
+}
+body{
+    width: 80%;
+    max-width: 800px;
+    margin: auto;
+}
+aside{
+    border: 1px solid black;
+    border-radius: 5px;
+    box-shadow: 2px 5px;
+}
+#jatekter {
+  width: 300px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-gap: 5px;
+  margin: 20px auto;
+}
+.cell {
+  width: 100px;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 36px;
+  font-weight: bold;
+  color:rgb(118, 2, 139);
+  background: #69db34;
+  border-radius: 10px;
+  cursor: pointer;
+  user-select: none;
+  
+}
+.cell:hover {
+  background: #ddd;
+}
+#resetGomb {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 20px;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
